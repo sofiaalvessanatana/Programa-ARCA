@@ -226,12 +226,14 @@ body {
 /* ========= CARROSSEL ========= */
 .carrossel {
     position: relative;
-    width: 800px;
+    width: 100%;
+    max-width: 800px;
     height: 450px;
     min-height: 260px;
     overflow: hidden;
     border-radius: var(--radius);
     background: var(--fundo-card);
+    flex-wrap: wrap;
 }
 
 .imagens {
@@ -1392,6 +1394,7 @@ body {
     display: flex;
     gap: 12px;
     margin-top: 4px;
+    flex-wrap: wrap;
 }
 
 .btn-voltar {
@@ -1936,6 +1939,10 @@ body {
 
 /* ========= RESPONSIVO ========= */
 @media (max-width: 768px) {
+    .opacoes{
+        grid-template-columns: 1fr;
+    }
+
     .topo {
         flex-wrap: wrap;
         gap: 10px;
